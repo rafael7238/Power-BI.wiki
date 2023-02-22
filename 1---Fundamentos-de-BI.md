@@ -12,3 +12,6 @@ Bi -> Conjunto de técnicas e ferramentas que transforma os dados brutos em conh
 1. DAta Warehouse -> Armazem de dados. Armazena dados estruturados, na maioria das vezes. Funciona para centralizar em um schema as informações.
 2. Data Mart -> Mini Data WareHouse. Conjunto de dados mais direcionado. 
 3. Data Lake -> Os dados ficam mais flexiveis, sem estar estruturado.
+## Análise de Dados
+Processo de resolução de problemas, tomada de decisões ou até mesmo recomendações para tomada de decisões, que se baseiam em dados históricos.
+
